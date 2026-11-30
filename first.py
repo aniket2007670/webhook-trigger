@@ -1,1 +1,3 @@
-print("Testing Jenkins SCM Polling - Build 2")
+print("Hello from Jenkins!")
+print("This is my latest commit!")
+print("Testing automatic SCM polling!")
