@@ -1,2 +1,1 @@
-print("vvce 
-")
+print("vvce ")
