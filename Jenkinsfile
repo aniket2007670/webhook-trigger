@@ -4,29 +4,29 @@ pipeline {
 
     stages {
 
-        stage('Checkout Code') {
+        stage('Checkout') {
             steps {
-                echo 'Getting latest code from GitHub'
+                echo 'Checking out latest GitHub code'
                 checkout scm
             }
         }
 
-        stage('Check Python') {
+        stage('Check Python Installation') {
             steps {
                 bat 'python --version'
             }
         }
 
-        stage('Run test.py') {
+        stage('Run Python Script') {
             steps {
-                echo 'Executing Python file...'
-                bat 'python test.py'
+                echo 'Executing first.py...'
+                bat 'python first.py'
             }
         }
 
-        stage('Build Completed') {
+        stage('Build Success') {
             steps {
-                echo 'Jenkins pipeline executed successfully!'
+                echo 'first.py executed successfully!'
             }
         }
     }
@@ -37,7 +37,7 @@ pipeline {
         }
 
         failure {
-            echo 'BUILD FAILED!'
+            echo 'BUILD FAILED! Check Console Output.'
         }
     }
 }
