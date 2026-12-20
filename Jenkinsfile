@@ -13,7 +13,7 @@ pipeline {
 
         stage('Check Python Installation') {
             steps {
-                bat 'python --version'
+                bat 'C:\\Users\\Anike\\AppData\\Local\\Programs\\Python\\Python314\\python.exe --version'
             }
         }
 
